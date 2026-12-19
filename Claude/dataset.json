@@ -1,0 +1,14 @@
+[
+  {
+    "task": "Write a regular expression to validate an AWS S3 ARN and extract the bucket name and object key as named capture groups (e.g., matching 'arn:aws:s3:::my-bucket/path/to/file.txt').",
+    "format": "regex"
+  },
+  {
+    "task": "Generate a JSON IAM policy document that grants read-only access (s3:GetObject and s3:ListBucket) restricted strictly to a bucket named 'company-reports-archive' and its contents.",
+    "format": "json"
+  },
+  {
+    "task": "Write a regular expression to validate an EC2 instance ID: 'i-' followed by either 8 or 17 lowercase hexadecimal characters (e.g., matching 'i-0abcd1234ef567890').",
+    "format": "regex"
+  }
+]

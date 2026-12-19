@@ -1,0 +1,12 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+    "python-envs.defaultPackageManager": "ms-python.python:pip",
+    "python.terminal.useEnvFile": true,
+    "python.defaultInterpreterPath": "/Users/jasonsuri/Documents/Pyhton/Claude/cli_project-nyyqxfy9/.venv/bin/python",
+    "python.analysis.extraPaths": [
+        "/Users/jasonsuri/Documents/Pyhton/Claude/cli_project-nyyqxfy9/.venv/lib/python3.12/site-packages"
+    ],
+    "code-runner.executorMapByGlob": {
+        "**/cli_project-nyyqxfy9/**/*.py": "/Users/jasonsuri/Documents/Pyhton/Claude/cli_project-nyyqxfy9/.venv/bin/python -u $fullFileName"
+    }
+}

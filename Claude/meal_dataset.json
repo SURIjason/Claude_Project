@@ -1,0 +1,47 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "188 cm",
+      "weight": "85 kg",
+      "goal": "Lean muscle hypertrophy (caloric surplus with high protein)",
+      "restrictions": "Gluten-free and lactose-free"
+    },
+    "solution_criteria": [
+      "Must provide a complete one-day meal plan including breakfast, lunch, dinner, and at least one high-protein snack.",
+      "Must strictly exclude gluten-containing grains (wheat, barley, rye) and dairy products containing lactose.",
+      "Caloric estimate must reflect a surplus suitable for an 85 kg individual aiming to build muscle (typically 2,800-3,200+ kcal).",
+      "Protein intake should be substantial (target approximately 1.6-2.2g per kg of body weight, around 140-185g+ total).",
+      "Must include estimated portion sizes or calorie/macro breakdowns for each meal."
+    ]
+  },
+  {
+    "prompt_inputs": {
+      "height": "162 cm",
+      "weight": "78 kg",
+      "goal": "Moderate fat loss (approx. 500 kcal deficit)",
+      "restrictions": "Strict vegan and peanut/tree nut allergy"
+    },
+    "solution_criteria": [
+      "Must include a full one-day meal plan with breakfast, lunch, and dinner (snacks optional).",
+      "Must completely avoid all animal products (meat, poultry, fish, dairy, eggs, honey, gelatin).",
+      "Must completely avoid peanuts and all tree nuts (almonds, walnuts, cashews, etc.).",
+      "Caloric target should reflect a sustainable deficit for a 162 cm, 78 kg individual (typically around 1,400-1,650 kcal).",
+      "Must incorporate nut-free, plant-based protein sources (e.g., lentils, beans, tofu, tempeh, seeds) to promote satiety during weight loss."
+    ]
+  },
+  {
+    "prompt_inputs": {
+      "height": "172 cm",
+      "weight": "63 kg",
+      "goal": "Maintain current weight and fuel endurance running (half-marathon training)",
+      "restrictions": "Pescatarian, low sodium"
+    },
+    "solution_criteria": [
+      "Must provide meals covering breakfast, lunch, dinner, and fuel/recovery snacks suitable for endurance activity.",
+      "Must exclude red meat and poultry, allowing seafood, eggs, dairy, and plant-based foods.",
+      "Must explicitly focus on low-sodium preparation methods, avoiding high-sodium processed foods, added salt, and canned items high in sodium.",
+      "Caloric balance should aim for weight maintenance (typically 2,200-2,600 kcal depending on running volume).",
+      "Carbohydrate proportion should be sufficiently high to support endurance glycogen replenishment."
+    ]
+  }
+]
