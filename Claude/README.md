@@ -42,6 +42,7 @@ From a run on 19 December 2026.
 - `Claude.py` demo: the math-tutor system prompt held. The model refused "Define quantum computing in one sentence" as off-topic, then solved 5x + 3 = 2 step by step (x = -1/5).
 - `Evals.py`: all 3 meal plans scored 10/10. A perfect score on every case means the grader is too easy, so the grading prompt is the next thing to tighten.
 - `Evals.py` tool use: asked for the exact time, the model called `get_current_datetime("%H:%M:%S")` and answered 20:37:31.
+- `Evals_aws.py`: averaged 9.7/10 over 3 tasks, and all 3 answers passed the syntax check. The IAM policy and the EC2 instance ID regex scored 10. The S3 ARN regex scored 9 because it only matches the standard `aws` partition (not `aws-cn` or `aws-us-gov`) and doesn't check bucket naming rules.
 - `RAG.py`: the 433,878-character report splits into 3,338 chunks by character, 521 by sentence, or 542 by section. All 542 section embeddings came from the cache. For "What did Apple do last year?", the closest chunk was the empty "Item 6. [Reserved]" (cosine distance 0.478), ahead of "Item 1. Business" (0.498). Near-empty sections rank too high, so they should be filtered out before embedding.
 
 ## MCP chat app
